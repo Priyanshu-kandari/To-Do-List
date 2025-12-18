@@ -274,6 +274,7 @@ ul{
     }
     .card{
         padding: 1.5rem;
+    min-height: 500px;
     }
     .input-group{
     gap: 0px;
