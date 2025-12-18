@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="glow-bg"></div>
+    <div class="card">
+        <header>
+            <div class="header-Text">
+                <h2 id="greeting">Hello</h2>
+                <p>Let's crush your goals.</p>
+            </div>
+            <div class="progress-ring">
+                <svg>
+                    <circle cx="30" cy="30" r="28"></circle>
+                    <circle cx="30" cy="30" r="28" id="progress"></circle>
+                    <span id="progress-text">0%</span>
+                </svg>
+            </div>
+        </header>
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder=" Add a new mission" autocomplete="off">
+            <button id="addBtn">
+                <i class="ri-add-line"></i>
+            </button>
+        </div>
+
+        <div class="list-container">
+            <ul id="tasklist">
+                <li class="task-item completed">
+                    <div class="check "></div>
+                    <span class="task-text">food</span>
+                    <button class="delete-btn">
+                        <i class="ri-delete-bin-line"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div id="credit"><a href="https://www.instagram.com/preyanshuuu/">Developed by Priyanshu kandari</a></div>
+    <script src="script.js"></script>
+</body>
+</html>
